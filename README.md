@@ -19,6 +19,8 @@
 </p>
 
 <div align="center">
+  
+[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fsaeedx302&style=for-the-badge)](https://rankistan.dev/#saeedx302)
 
   [![Years Badge](https://badges.pufler.dev/years/saeedx302?style=for-the-badge&color=63a4ff)](https://badges.pufler.dev)
   [![Repos Badge](https://badges.pufler.dev/repos/saeedx302?style=for-the-badge&color=63a4ff)](https://badges.pufler.dev)
@@ -27,8 +29,10 @@
 </div>
 
 ---
-
+<div align="center">
+  
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=saeedx302&data=followers,repositories,stars&theme=darkmode)](https://github.com/saeedx302)
+</div>
 
 ---
 
