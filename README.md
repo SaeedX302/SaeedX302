@@ -35,9 +35,9 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://telemetry.tsunstudio.cv/p/236UtnBKLYwt3U23nij5WFD73j2JEXUgodwTXPuwvkbhdoyE8qunGlVBIveb14iW6NJp_9C3aEr2aMFfzgAyQCQYjYC_Y55V2Mrb0l0mJYw0bpRfsbCcQGjUUmQoe0WI7u11dg.svg?theme=dark&top=1">
-  <source media="(prefers-color-scheme: light)" srcset="https://telemetry.tsunstudio.cv/p/236UtnBKLYwt3U23nij5WFD73j2JEXUgodwTXPuwvkbhdoyE8qunGlVBIveb14iW6NJp_9C3aEr2aMFfzgAyQCQYjYC_Y55V2Mrb0l0mJYw0bpRfsbCcQGjUUmQoe0WI7u11dg.svg?theme=light&top=1">
-  <img alt="Open Source Impact" src="https://telemetry.tsunstudio.cv/p/236UtnBKLYwt3U23nij5WFD73j2JEXUgodwTXPuwvkbhdoyE8qunGlVBIveb14iW6NJp_9C3aEr2aMFfzgAyQCQYjYC_Y55V2Mrb0l0mJYw0bpRfsbCcQGjUUmQoe0WI7u11dg.svg?theme=dark&top=1">
+  <source media="(prefers-color-scheme: dark)" srcset="https://telemetry.tsunstudio.cv/p/pYbTzqJI-NBpBkYeryE0Z2YGeD10zqXbUOVFOyff3HmFBPxTicJpDhUyi4Vy_Itg4zaJPYu7TbMygaQw2q2kr3Suu_Rja4b-XXNecOwceQtOCgHkhyELjxjMW2pnj4XQ3CVk5xijjbw4Y2NR-tRC3cJM6g.svg?theme=dark&top=1">
+  <source media="(prefers-color-scheme: light)" srcset="https://telemetry.tsunstudio.cv/p/pYbTzqJI-NBpBkYeryE0Z2YGeD10zqXbUOVFOyff3HmFBPxTicJpDhUyi4Vy_Itg4zaJPYu7TbMygaQw2q2kr3Suu_Rja4b-XXNecOwceQtOCgHkhyELjxjMW2pnj4XQ3CVk5xijjbw4Y2NR-tRC3cJM6g.svg?theme=light&top=1">
+  <img alt="Open Source Impact" src="https://telemetry.tsunstudio.cv/p/pYbTzqJI-NBpBkYeryE0Z2YGeD10zqXbUOVFOyff3HmFBPxTicJpDhUyi4Vy_Itg4zaJPYu7TbMygaQw2q2kr3Suu_Rja4b-XXNecOwceQtOCgHkhyELjxjMW2pnj4XQ3CVk5xijjbw4Y2NR-tRC3cJM6g.svg?theme=dark&top=1">
 </picture>
 
 ---
